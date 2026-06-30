@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "12711769444",
+    "project_id": "mascotasfirebase-ec655",
+    "storage_bucket": "mascotasfirebase-ec655.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12711769444:android:42ef72ae274c2ae0473671",
+        "android_client_info": {
+          "package_name": "com.edu.mascotasfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFkp9He4la4CdLUMNBtMJ2nKcqOMBvXKE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
